@@ -8,6 +8,8 @@ public class SbiLoneAppApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SbiLoneAppApplication.class, args);
+		int a =10;
+		System.out.println(a);
 	}
 
 }
